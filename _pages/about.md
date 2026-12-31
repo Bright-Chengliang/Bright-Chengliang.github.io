@@ -23,6 +23,8 @@ I am currently a Ph.D. student at the [Department of Computing (COMP)](https://w
 My research interests focus on **Generative Recommendation (RecAgents)**, **Long-Horizon Agent Memory Architectures**, and **LLM Inference Efficiency & Trustworthy AI**.
 
 # 🔥 News
+- *2026.12*: Our new preprint, **LaMR: Latent Memory for Long-Horizon Recommendation Agents**, is now available on arXiv. 📄
+- *2026.12*: Our new preprint, **Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation**, is now available on arXiv. 📄
 - *2026.08*: Our new preprint, [From Solo Control to Enterprise Scale Through Agentic AI: A Survey of One-Person Agentic Company (OPAC)](https://www.preprints.org/manuscript/202608.1414), is now available on Preprints.org. 📄
 - *2026.01*: One first-author paper is accepted by TheWebConf (WWW) 2026! 🎉
 - *2024.01*: One co-author paper is accepted by IEEE ICRA 2024! 🎉
@@ -44,6 +46,11 @@ My research interests focus on **Generative Recommendation (RecAgents)**, **Long
 
 # 📝 Publications
 
+### Preprints
+- LaMR: Latent Memory for Long-Horizon Recommendation Agents, **Chengliang Liu**, Haohao Qu, Wenqi Fan, Qing Li, *arXiv preprint*, 2026
+- Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation, **Chengliang Liu**, Liang-Bo Ning, Wenqi Fan, Qing Li, *arXiv preprint*, 2026
+
+### Peer-Reviewed Papers
 - [Inference Cost Attacks for Retrieval-Augmented Large Language Models](https://dl.acm.org/doi/10.1145/3774904.3792683), **Chengliang Liu**<sup>*</sup>, Liangbo Ning<sup>*</sup>, Yujuan Ding, Wenqi Fan, TheWebConf (WWW) 2026
 - [A Deep Learning Method Based on Triplet Network Using Self-Attention for Tactile Grasp Outcomes Prediction](https://ieeexplore.ieee.org/document/10152475), **Chengliang Liu**, Zhengkun Yi, Binhua Huang, Zhenning Zhou, Senlin Fang, Xiaoyu Li, Yupo Zhang, Xinyu Wu, IEEE Transactions on Instrumentation and Measurement (TIM)
 - [A Self-supervised Contrastive Learning Method for Grasp Outcomes Prediction](https://ieeexplore.ieee.org/document/10249649), **Chengliang Liu**, Binhua Huang, Yiwen Liu, Yuanzhe Su, Ke Mai, Yupo Zhang, Zhengkun Yi, Xinyu Wu, 2023 IEEE International Conference on Real-time Computing and Robotics (RCAR)
